@@ -4,7 +4,7 @@ The Phylogenetics module consists of two exercises: 1) the cytochrome c exercise
 
 ### SUBMISSION:
 
-+ README file for module
++ README file for phylogenetics module
 
 **Cytochrome c exercise**
 + Answers to questions
