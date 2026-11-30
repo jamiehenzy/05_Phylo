@@ -6,14 +6,14 @@ The Phylogenetics module consists of two exercises: 1) the cytochrome c exercise
 
 + README file for module
 
-Cytochrome c exercise
+**Cytochrome c exercise**
 + Answers to questions
 + File with full names AND file with shortened names
 + Screenshot of alignment
 + Screenshot of tree
 + Text describing what you did: what were the data, what analyses did you perform, what was the outcome and its significance?
 
-Retrovirus (RV) sequences in fish exercise  
+**Retrovirus (RV) sequences in fish exercise**  
 + Completed R markdown script for RV_seqs_in_fish.Rmd
 + PNG of alignment
 + PNG of final trees
