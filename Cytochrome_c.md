@@ -14,7 +14,8 @@ In the Organism section, you can add as many boxes as needed to make your search
 + donkey (Equus asinus)
 + pig (Sus scrofa)
 + wabbit (Oryctolagus cuniculus)
-+ kangaroo (Macropus rufus or fuliginosus)
++ kangaroo (Macropus rufus or fuliginosus): MGDVEKGKKI FVQKCAQCHT VEKGGKHKTG PNLNGIFGRK TGQAPGFTYT DANKNKGIIW
+     GEDTLMEYLE NPKKYIPGTK MIFAGIKKKG ERADLIAYLK KATNE
 + pigeon (Columba livia)
 + duck (Anas platyrhynchos)
 + chicken (Gallus gallus)
