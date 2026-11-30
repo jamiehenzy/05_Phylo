@@ -57,5 +57,5 @@ c. How might the choice of model could affect your tree?
 
 7. Write a few lines interpreting your results. For example, do the clades reflect the groupings you expected? Where is the outgroup located? What clades have the strongest bootstrap support and which clades are weakly supported?
 
-<img width="468" height="644" alt="image" src="https://github.com/user-attachments/assets/2227d8ab-555f-4284-8a5e-1f93c189d5dc" />
+
 
