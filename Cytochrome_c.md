@@ -32,6 +32,7 @@ Make a duplicate of the file with the FASTA sequences. In the copy, replace ever
 Save the file. Go to Clustal Omega (Google it!). Make sure the sequence type is set to "Protein". Upload or paste contents from your sequence file. As Output, select PHYLIP, then submit!
 
 4. Scroll down on the "Tool Output" section and click "Show" under "Coloured sequences" when you get your results. This is the alignment in PHYLIP format. The numbers on the first line indicate how many sequences, and the length of the alignment. Take a screenshot and paste it below.
+
 a. Look for substitutions in the alignment.  Are they in particular regions, and what might that suggest about functional constraints? 
 
 b. Which pair of species is most similar, and which is most divergent — does that match your prediction?
