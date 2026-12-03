@@ -48,17 +48,31 @@ Download the alignment, using the Download button next to the black and white al
 
 In this section you’ll use your multiple sequence alignment (MSA) to generate a phylogenetic tree. Verify that your alignment shows the common names and NOT the accession numbers.  This last bit is important for you to be able to interpret the output of the tree.
 
-Go to an online tree generation site called PhyML. Select "file" and "amino-Acids" in the Input Data section. Use the Choose File button to find the phylip file you downloaded from Clustal Omega. Choose LG for the Substitution Model. Open the Branch Supports section. Recall from lecture that you should use aLRT if available, but for the sake of demonstrating bootstrap values, choose instead bootstrapping and enter a value of 100. Leave everything else on the default setting and hit "Run analysis". 
+PhyML is a maximum-likelihood analysis program. It exists on the cluster in the shared folder as a conda environment. After activating the environment, you can enter a command to perform a ML analysis under the 'LG' model and generate a tree file. Recall from lecture that you should use aLRT if available, but for the sake of demonstrating bootstrap values, we're using 100 bootstraps. The input file will be the .phylip file you downloaded from Clustal Omega. Look at the command and guess what each component means:
 
-5.a. Considering the lecture content on phylogenetics, does this tree generator use a maximum likelihood or neighbor-joining method? Is this a character-based or distance-based method? 
+`phyml -i <input.file> -d aa -m LG -b 100`
+
+
+5.a. Considering the lecture content on phylogenetics, is this a character-based or distance-based method? 
 
 b. What is the LG model (you’ll need to look it up – it is not in the slide set)?
 
 c. How might the choice of model could affect your tree?
 
-6. When the tree is available to visualize, click the link and play with the various buttons that change the format, such as the arrow at the right that let you enlarge the tree. Take a screenshot of the Phylogram in Linear format and Display support values of your tree and paste it below.
+Running the phyml command produces several output files, one of which ends in tree.txt. This file contains the information to generate a tree, but in a format called Newick. To render the tree from Newick you'll need a tree program. Download onto your computer the free program "FigTree". I downloaded v1.4.4. from the creator's Github site:
 
-7. Write a few lines interpreting your results. For example, do the clades reflect the groupings you expected? Where is the outgroup located? What clades have the strongest bootstrap support and which clades are weakly supported?
+[FigTree per Rambaud](https://github.com/rambaut/figtree/releases#release-v1.4.4)
+
+6. While in FigTree, open your file that ends in tree.txt (you'll need to download it from the cluster first). Play with the various options in the left-side toolbar to "prettify" your tree. For the submission, make sure your tree is showing:
+
++ linear format (not a starburst or circular)
++ a scale bar
++ nodes labeled with bootstrap support
++ tips labeled with common names of species
+
+Once you're happy with your tree, take a screenshot for the assignment.
+
+7. Write a few lines interpreting your results. For example, do the clades reflect the groupings you expected? Where is the outgroup located? What clades have the strongest bootstrap support and which clades are weakly supported? How does your tree compare to the cartoon tree in the slide set?
 
 
 
